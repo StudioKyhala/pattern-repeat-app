@@ -44,14 +44,20 @@ These pictures use a flat placeholder: a leaf, a small sprig, and a cluster of d
 
 ## The kind of work it's for
 
-A few of Kyhala's own hand-painted Chinoiserie stripes, the kind of repeat the app is being built to make. These are small previews of finished patterns.
+A mix of Kyhala's own finished patterns, including florals, stripes, plaids and geometrics, the kind of repeat the app is being built to make. These are small, watermarked previews.
 
 ![Teal Peony Garden Trailing Peony Stripe, Linen Cream](made-with/01-teal-peony-garden-trailing-peony-stripe-linen-cream.jpg)
-![Teal Peony Garden Trailing Peony Stripe, Ink Navy](made-with/02-teal-peony-garden-trailing-peony-stripe-ink-navy.jpg)
-![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Linen White](made-with/03-summer-chinoiserie-trailing-peony-stripe-green-bars-linen-white.jpg)
-![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy](made-with/04-summer-chinoiserie-trailing-peony-stripe-green-bars-ink-navy.jpg)
-![Hand-Painted Chinoiserie Floral Trailing Peony Stripe with Red Peony Bars, Duck Egg](made-with/05-hand-painted-chinoiserie-floral-trailing-peony-stripe-red-peony-bars-duck-egg.jpg)
-![Hand-Painted Chinoiserie Floral Trailing Peony Stripe with Red Peony Bars, Aubergine](made-with/06-hand-painted-chinoiserie-floral-trailing-peony-stripe-red-peony-bars-aubergine.jpg)
+![Summer Chinoiserie with Birds and Butterflies, Ink Navy](made-with/02-summer-chinoiserie-with-birds-and-butterflies-ink-navy.jpg)
+![Hand-Painted Chinoiserie Floral Country Plaid, Off-White Cream](made-with/03-hand-painted-chinoiserie-floral-country-plaid-off-white-cream.jpg)
+![Hand-Painted Chinoiserie Floral Petite Sprig, Off-White Cream](made-with/04-hand-painted-chinoiserie-floral-petite-sprig-off-white-cream.jpg)
+![Teal Peony Garden Cracked Ice Lattice, Linen Cream](made-with/05-teal-peony-garden-cracked-ice-lattice-linen-cream.jpg)
+![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy](made-with/06-summer-chinoiserie-trailing-peony-stripe-green-bars-ink-navy.jpg)
+![Summer Chinoiserie Madras Plaid, Linen White](made-with/07-summer-chinoiserie-madras-plaid-linen-white.jpg)
+![Summer Chinoiserie Petite Sprig, Linen White](made-with/08-summer-chinoiserie-petite-sprig-linen-white.jpg)
+![Summer Chinoiserie Asanoha Hemp Leaf, Linen White](made-with/09-summer-chinoiserie-asanoha-hemp-leaf-linen-white.jpg)
+![Hand-Painted Chinoiserie Floral Trailing Peony Stripe with Red Peony Bars, Duck Egg](made-with/10-hand-painted-chinoiserie-floral-trailing-peony-stripe-red-peony-bars-duck-egg.jpg)
+![Hand-Painted Chinoiserie Floral Windowpane Plaid, Ink Navy](made-with/11-hand-painted-chinoiserie-floral-windowpane-plaid-ink-navy.jpg)
+![Hand-Painted Chinoiserie Floral Shippo Linked Circles, Off-White Cream](made-with/12-hand-painted-chinoiserie-floral-shippo-linked-circles-off-white-cream.jpg)
 
 © 2026 Studio Kyhala. All rights reserved. These images may not be copied, reused or used to train AI models without written permission.
 
