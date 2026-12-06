@@ -59,6 +59,11 @@ A mix of Kyhala's own finished patterns, including florals, stripes, plaids and 
 ![Hand-Painted Chinoiserie Floral Windowpane Plaid, Ink Navy](made-with/11-hand-painted-chinoiserie-floral-windowpane-plaid-ink-navy.jpg)
 ![Hand-Painted Chinoiserie Floral Shippo Linked Circles, Off-White Cream](made-with/12-hand-painted-chinoiserie-floral-shippo-linked-circles-off-white-cream.jpg)
 
-© 2026 Studio Kyhala. All rights reserved. These images may not be copied, reused or used to train AI models without written permission.
+And one of them as wallpaper in two room mockups:
+
+![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy, as wallpaper above a mantel in a room mockup](made-with/13-room-mockup-summer-chinoiserie-trailing-peony-stripe-ink-navy.jpg)
+![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy, as wallpaper behind a plaster bust in a room mockup](made-with/14-bust-mockup-summer-chinoiserie-trailing-peony-stripe-ink-navy.jpg)
+
+© 2026 Studio Kyhala. The pattern designs and images are Studio Kyhala's, except the room scenes in the wallpaper mockups, which are licensed templates. These images may not be copied, reused or used to train AI models without written permission.
 
 by Studio Kyhala
