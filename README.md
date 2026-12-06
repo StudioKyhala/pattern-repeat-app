@@ -47,7 +47,6 @@ These pictures use a flat placeholder: a leaf, a small sprig, and a cluster of d
 A mix of Kyhala's own finished patterns, including florals, stripes, plaids and geometrics, the kind of repeat the app is being built to make. These are small, watermarked previews.
 
 ![Teal Peony Garden Trailing Peony Stripe, Linen Cream](made-with/01-teal-peony-garden-trailing-peony-stripe-linen-cream.jpg)
-![Summer Chinoiserie with Birds and Butterflies, Ink Navy](made-with/02-summer-chinoiserie-with-birds-and-butterflies-ink-navy.jpg)
 ![Hand-Painted Chinoiserie Floral Country Plaid, Off-White Cream](made-with/03-hand-painted-chinoiserie-floral-country-plaid-off-white-cream.jpg)
 ![Hand-Painted Chinoiserie Floral Petite Sprig, Off-White Cream](made-with/04-hand-painted-chinoiserie-floral-petite-sprig-off-white-cream.jpg)
 ![Teal Peony Garden Cracked Ice Lattice, Linen Cream](made-with/05-teal-peony-garden-cracked-ice-lattice-linen-cream.jpg)
@@ -59,11 +58,14 @@ A mix of Kyhala's own finished patterns, including florals, stripes, plaids and 
 ![Hand-Painted Chinoiserie Floral Windowpane Plaid, Ink Navy](made-with/11-hand-painted-chinoiserie-floral-windowpane-plaid-ink-navy.jpg)
 ![Hand-Painted Chinoiserie Floral Shippo Linked Circles, Off-White Cream](made-with/12-hand-painted-chinoiserie-floral-shippo-linked-circles-off-white-cream.jpg)
 
-And one of them as wallpaper in two room mockups:
+And some of them as wallpaper in kitchen mockups:
 
-![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy, as wallpaper above a mantel in a room mockup](made-with/13-room-mockup-summer-chinoiserie-trailing-peony-stripe-ink-navy.jpg)
-![Summer Chinoiserie Trailing Peony Stripe with Green Bars, Ink Navy, as wallpaper behind a plaster bust in a room mockup](made-with/14-bust-mockup-summer-chinoiserie-trailing-peony-stripe-ink-navy.jpg)
+![Teal Peony Garden Trailing Peony Stripe, Linen Cream, as wallpaper in a kitchen](made-with/15-kitchen-mockup-teal-peony-garden-trailing-peony-stripe-linen-cream.jpg)
+![Hand-Painted Chinoiserie Floral Country Plaid, Off-White Cream, as wallpaper in a kitchen](made-with/17-kitchen-mockup-hand-painted-chinoiserie-floral-country-plaid-off-white-cream.jpg)
+![Hand-Painted Chinoiserie Floral Petite Sprig, Off-White Cream, as wallpaper in a kitchen](made-with/18-kitchen-mockup-hand-painted-chinoiserie-floral-petite-sprig-off-white-cream.jpg)
+![Teal Peony Garden Cracked Ice Lattice, Linen Cream, as wallpaper in a kitchen](made-with/19-kitchen-mockup-teal-peony-garden-cracked-ice-lattice-linen-cream.jpg)
+![Hand-Painted Chinoiserie Floral Trailing Peony Stripe with Red Peony Bars, Duck Egg, as wallpaper in a kitchen](made-with/20-kitchen-mockup-hand-painted-chinoiserie-floral-trailing-peony-stripe-red-peony-bars-duck-egg.jpg)
 
-© 2026 Studio Kyhala. The pattern designs and images are Studio Kyhala's, except the room scenes in the wallpaper mockups, which are licensed templates. These images may not be copied, reused or used to train AI models without written permission.
+© 2026 Studio Kyhala. The pattern designs and images are Studio Kyhala's, except the room scenes in the mockups, which are licensed templates. These images may not be copied, reused or used to train AI models without written permission.
 
 by Studio Kyhala
