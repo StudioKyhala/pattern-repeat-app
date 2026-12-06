@@ -8,7 +8,7 @@ A pattern-repeat web app Kyhala is building (working title) takes a scan of an a
 
 Your art, never generated.
 
-The app only places motifs the artist painted. It does not invent artwork or slip in extra marks. Your scans are processed in your browser. Your art is not used to train AI models, by us or by the services we use. Artists will be able to delete their art and their account at any time.
+The app only places motifs the artist painted. It does not invent artwork or slip in extra marks. Your scans are processed in your browser. Your art will not be used to train AI models, by us or by the services we use. Artists will be able to delete their art and their account at any time.
 
 ## Working with a scan
 
